@@ -20,18 +20,18 @@ export class SlashCompleteSettingsTab extends PluginSettingTab {
 		callout.appendText("Need help? Check out the ");
 		callout.appendChild(
 			createEl("a", {
-				text: "SlashComplete documentation",
+				text: "SlashComplete UI documentation",
+				href: "https://github.com/isodesne/slash-complete-ui",
+			})
+		);
+		callout.appendText(". Fork of ");
+		callout.appendChild(
+			createEl("a", {
+				text: "SlashComplete by Spiderpig86",
 				href: "https://github.com/Spiderpig86/slash-complete",
 			})
 		);
-		callout.appendText(". You can support continued development by ");
-		callout.appendChild(
-			createEl("a", {
-				text: "buying me a coffee",
-				href: "https://github.com/sponsors/Spiderpig86",
-			})
-		);
-		callout.appendText(" ☕");
+		callout.appendText(".");
 
 		new Setting(containerEl).setName(`Basics`).setHeading();
 		new Setting(containerEl)
